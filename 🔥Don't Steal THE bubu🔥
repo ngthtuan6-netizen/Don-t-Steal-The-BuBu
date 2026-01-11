@@ -1,0 +1,8 @@
+gg.setVisible(false)
+::start::
+m=gg.choice({"🛡️ BẤT TỬ","💰 TIỀN","⚡ TỐC","🚪 THOÁT"},nil,"BUBU SCRIPT")
+if m==1 then gg.searchNumber("100",gg.TYPE_FLOAT) t=gg.getResults(10) for i,v in ipairs(t) do v.value=999 v.freeze=true end gg.setValues(t) gg.toast("BẤT TỬ ON")
+elseif m==2 then gg.searchNumber("5000",gg.TYPE_DWORD) t=gg.getResults(5) for i,v in ipairs(t) do v.value=999999 end gg.setValues(t) gg.toast("TIỀN MAX")
+elseif m==3 then gg.searchNumber("1.0",gg.TYPE_FLOAT) t=gg.getResults(5) for i,v in ipairs(t) do v.value=3.0 end gg.setValues(t) gg.toast("TĂNG TỐC")
+elseif m==4 then gg.toast("BYE!") os.exit() end
+goto start
